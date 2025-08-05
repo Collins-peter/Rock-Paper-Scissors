@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="introContainer">
+            <p class="introLine">Are You Ready, Player?</p><br>
+            <h4 class="tap" onclick="revealGame()">Tap to Play</h4>
+        </div>
+
+        <div class="gameContainer">
+            <h1>Rock Paper Scissors</h1><br>
+            <div class="imageContainer">
+                <img src="raised-fist_270a.png" onclick="playGame('rock')"></img>
+                <img src="raised-hand_270b.png" onclick="playGame('paper')"></img>
+                <img src="crossed-fingers_1f91e.png" onclick="playGame('scissors')" class="crossFinger"></img>
+            </div>
+
+            <p class="result">Decisions Made</p>
+            <h3 class="score"> You: 0 | Computer: 0</h3>
+            <button onclick="reset()">Reset</button>
+        </div>
+    </div>
+</body>
+<script src="index.js"></script>
+</html>

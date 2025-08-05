@@ -1,0 +1,135 @@
+
+    body{
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .mainContainer {
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        top: 50px;
+    }
+
+    .introContainer {
+        position: absolute;  
+    }
+    .introLine{
+        font-size: xx-large;
+        font-style: italic;
+        animation: introAnim 3s ease-in-out forwards;
+    }
+    .tap {
+        animation: scaleAnim 3s ease-in-out infinite alternate;
+        color:#28809A;
+        font-size: large;
+        cursor: grab;
+    }
+
+    .gameContainer{
+        transform: rotateY(90deg);
+    }
+    
+    h1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 500;
+        font-style: italic;
+        color: rgb(62, 62, 255);
+        border: dashed rgb(32, 32, 145);
+        height: 60px;
+    }
+    img{
+        margin-left: 30px;
+        border-radius: 50%;
+        border: solid 3px  rgb(48, 247, 48);
+        background: grey;
+        height: 170px;
+        width: 170px;
+        cursor: grabbing;
+    }
+    
+    .imageContainer{
+        height: 210px;
+        text-align: center;
+        padding-top: 30px;
+        
+    }
+    .crossFinger{
+        width: 200px;
+    }
+    .result{
+        font-size: xxx-large;
+        font-style: italic;
+        color: #28809A;
+
+    }
+    .score{
+        font-size: xx-large;
+        font-family: cursive;
+        color: blue;
+    }
+    button{
+        height: 50px;
+        width: 80px;
+        font-size: x-large;
+        font-style: oblique;
+        border: solid 2px #28809A;
+        border-radius: 6px;
+        cursor: grab;
+    }
+
+
+    /*KEYFRAMES*/
+    @keyframes introAnim {
+        0% {transform: translateX(600px);}
+        30% {transform: translateX(-170px);}
+        60% {transform: translateX(170px);}
+        80% {transform: translateX(-100px);}
+        100% {transform: translateX(0px);}
+    }
+
+    @keyframes scaleAnim {
+        from {transform: scaleX(1);}
+        to {transform: scaleX(1.5);}
+    }
+
+    @keyframes rotateGame {
+        from {transform: rotateY(0deg);}
+        to {transform: rotateY(-90deg);}
+    }
+
+    /*Media*/
+    @media (max-width: 600px) {
+        body{
+            margin-top: 40px;
+        }
+        img{
+            width: 50px;
+            height: 50px;
+            margin-right: 10px;
+            position: relative;
+            bottom: 15px;
+        }
+        .crossFinger{
+            width: 50px;
+        }
+        .imageContainer {
+            height: 50px;
+            background: #FDECBA;
+        }
+        .result{
+            font-size: x-large;
+        }
+        .score{
+            font-size: larger;
+        }
+
+    }
